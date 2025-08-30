@@ -1,0 +1,46 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Search Bar */
+.search-bar input {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+.search-bar input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0,123,255,0.5);
+}
+
+/* Recipe Card */
+.recipe-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+.recipe-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Recipe Detail Page */
+.recipe-detail {
+    border-radius: 15px;
+}
+.recipe-detail img {
+    max-height: 400px;
+    object-fit: cover;
+}
+.recipe-detail h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+.recipe-detail ul li {
+    margin-bottom: 6px;
+}
